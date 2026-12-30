@@ -1,0 +1,351 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f7f7fa;
+    color: #252333;
+    min-height: 100vh;
+}
+
+.page {
+    min-height: 100vh;
+    padding: 18px 7%;
+    display: flex;
+    flex-direction: column;
+    background: #f7f7fa;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1080px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.logo {
+    font-family: 'Outfit', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #8065ad;
+}
+
+.nav-text {
+    color: #898694;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.main-content {
+    max-width: 1080px;
+    width: 100%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.heading .tag {
+    display: inline-block;
+    color: #755b9e;
+    background: #eee9f5;
+    padding: 8px 13px;
+    border-radius: 5px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.heading h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(42px, 5vw, 64px);
+    line-height: 1.08;
+    letter-spacing: -1px;
+    margin: 20px 0;
+    color: #292635;
+}
+
+.heading h1 span {
+    color: #8065ad;
+}
+
+.heading p {
+    color: #777482;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 330px;
+}
+
+.calculator {
+    background: #ffffff;
+    border: 1px solid #e9e7ee;
+    border-radius: 12px;
+    padding: 23px 25px;
+    box-shadow: 0 5px 20px rgba(30, 25, 45, 0.05);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 19px;
+}
+
+.card-header h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #292635;
+}
+
+.card-header p {
+    color: #898694;
+    margin-top: 4px;
+    font-size: 12px;
+}
+
+.icon {
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    background: #f0ebf7;
+    color: #8065ad;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    color: #5e5a69;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    background: #faf9fc;
+    border: 1px solid #e4e1e9;
+    border-radius: 7px;
+    padding: 0 12px;
+}
+
+.input-box span {
+    color: #8065ad;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    background: #faf9fc;
+    color: #292635;
+    border: 1px solid #e4e1e9;
+    border-radius: 7px;
+    padding: 10px 12px;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.input-box input {
+    border: none;
+}
+
+input:focus,
+.input-box:focus-within {
+    border-color: #a18abd;
+}
+
+input::placeholder {
+    color: #aaa6b2;
+}
+
+.tip-options {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+}
+
+.tip-btn {
+    padding: 9px 5px;
+    background: #f8f7fa;
+    border: 1px solid #e5e2eb;
+    border-radius: 6px;
+    color: #555160;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.tip-btn:hover {
+    border-color: #9a83ba;
+}
+
+.tip-btn.active {
+    background: #8065ad;
+    border-color: #8065ad;
+    color: #ffffff;
+}
+
+.custom-tip {
+    margin-top: 11px;
+}
+
+.custom-tip input {
+    margin-top: 0;
+}
+
+.calculate-btn {
+    width: 100%;
+    padding: 12px;
+    background: #8065ad;
+    border: none;
+    border-radius: 7px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.calculate-btn:hover {
+    background: #705695;
+}
+
+.calculate-btn span {
+    float: right;
+    font-size: 18px;
+}
+
+.error {
+    color: #d34d4d;
+    font-size: 12px;
+    margin: -5px 0 9px;
+}
+
+.result {
+    margin-top: 15px;
+    background: #f5f1fa;
+    border: 1px solid #e8e0f1;
+    border-radius: 8px;
+    padding: 14px 16px;
+}
+
+.result-title {
+    color: #777080;
+    font-size: 10px;
+    letter-spacing: 1.2px;
+}
+
+.result h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    margin: 5px 0 10px;
+    color: #705695;
+    overflow-wrap: anywhere;
+}
+
+.result-details > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 0;
+    border-top: 1px solid #e6deed;
+    font-size: 12px;
+}
+
+.result-details span {
+    color: #777482;
+}
+
+.result-details strong {
+    color: #34303e;
+    text-align: right;
+}
+
+.per-person strong {
+    color: #8065ad;
+}
+
+footer {
+    text-align: center;
+    color: #9995a1;
+    font-size: 11px;
+    margin-top: 12px;
+    padding-bottom: 5px;
+}
+
+@media (max-width: 850px) {
+    .page {
+        padding: 18px 5%;
+    }
+
+    .main-content {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin: 30px auto;
+        max-width: 550px;
+    }
+
+    .heading {
+        text-align: center;
+    }
+
+    .heading p {
+        margin: auto;
+    }
+
+    .heading h1 {
+        font-size: 43px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page {
+        padding: 15px 12px;
+    }
+
+    .nav-text {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .main-content {
+        margin: 22px auto;
+        gap: 18px;
+    }
+
+    .calculator {
+        padding: 17px 14px;
+    }
+
+    .heading h1 {
+        font-size: 38px;
+    }
+
+    .result h2 {
+        font-size: 25px;
+    }
+}
